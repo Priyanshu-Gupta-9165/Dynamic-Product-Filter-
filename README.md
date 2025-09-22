@@ -18,7 +18,7 @@ A responsive web application that allows users to filter products by category us
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://priyanshu-gupta-9165.github.io/dynamic-product-filter/)
+[View Live Demo](https://priyanshu-gupta-9165.github.io/Dynamic-Product-Filter-/)
 
 ## 🛠️ Technologies Used
 
